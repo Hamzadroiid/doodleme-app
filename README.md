@@ -101,6 +101,10 @@ C'est le cœur du projet, pas une option :
 - Parcours complets testés dans Chrome sur plusieurs tailles d'écran, avec captures automatiques.
 - TypeScript strict de bout en bout.
 
+## Au-delà de l'app
+
+Pour faire connaître Doudou aux enfants, j'ai aussi publié un **livre de coloriage papier** avec la mascotte, imprimé à la demande sur Amazon (KDP) : [voir le livre sur Amazon](https://www.amazon.fr/dp/B0HTCSC2TL). Les enfants découvrent le personnage sur papier, puis le retrouvent dans l'app.
+
 ## Ce que ce projet m'a appris
 
 - Mener une app **de l'idée jusqu'à l'App Store** : conception, développement, hébergement, captures, fiche, conformité aux règles d'Apple pour les apps destinées aux enfants, et échanges avec l'équipe de vérification.
