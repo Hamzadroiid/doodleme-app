@@ -14,7 +14,7 @@
 ---
 
 > Le code source est privé. Ce dépôt présente le projet : ce qu'il fait, comment il est construit et les choix techniques que j'ai faits.
-> Statut : **version 1.0 en cours de validation sur l'App Store** (France, Belgique, Suisse, Luxembourg).
+> Statut : **version 1.0 en cours de validation sur l'App Store** (France, Belgique, Suisse, Luxembourg). Site : [doodleme.fr](https://doodleme.fr)
 
 <p align="center">
   <img src="captures/1-atelier.png" width="200" alt="L'atelier de coloriage">
@@ -112,7 +112,7 @@ C'est le cœur du projet, pas une option :
 
 <p align="center">
   <img src="captures/site.png" width="720" alt="Le site de présentation de DoodleMe"><br>
-  <sub>Le site de présentation : <a href="https://dessine-moi.onrender.com">dessine-moi.onrender.com</a></sub>
+  <sub>Le site de présentation : <a href="https://doodleme.fr">doodleme.fr</a></sub>
 </p>
 
 <p align="center">Conçu et développé par <strong>Hamza Sebiane</strong>.</p>
